@@ -1,0 +1,23 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# Build outputs
+target/
+build/
+out/
+*.class
+QuanLyDuAn.jar
+
+# Runtime data & logs
+config/
+data/
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db

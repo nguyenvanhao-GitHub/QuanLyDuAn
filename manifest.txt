@@ -1,0 +1,4 @@
+Main-Class: vn.qlda.App
+Class-Path: lib/flatlaf-3.5.4.jar lib/h2-2.3.232.jar lib/mariadb-java-client-2.7.6.jar
+Implementation-Title: Quan ly du an
+Implementation-Version: 1.0.0
